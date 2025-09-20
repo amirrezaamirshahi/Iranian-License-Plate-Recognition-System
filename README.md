@@ -1,6 +1,9 @@
 # PlateGate - Iranian License Plate Recognition System
 
-![PlateGate Logo](https://via.placeholder.com/150x150.png?text=PlateGate)  
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![Python 3.8+](https://img.shields.io/badge/Python-3.8%2B-blue.svg)](https://www.python.org/downloads/)
+[![Jupyter Notebook](https://img.shields.io/badge/Jupyter-Notebook-orange.svg)](https://jupyter.org/)
+
 **PlateGate** is an advanced system for recognizing Iranian vehicle license plates and managing entry/exit events. Built with modern technologies like **YOLO** for plate detection, **CNN** for character recognition, and **FastAPI** for the backend API, it provides a robust solution for automated vehicle tracking and billing based on parking duration. The project includes a user-friendly web interface for uploading images, viewing detection results, and generating payroll reports.
 
 
@@ -160,10 +163,9 @@ Due to the sensitive nature of the project, a live demo is not provided in this 
 
 ---
 
-## License
-This project is licensed under the MIT License. See the `LICENSE` file for details.
 
-> **Note**: The model files and certain implementation details are proprietary and not included in this repository.
+
+
 
 ---
 

@@ -4,11 +4,7 @@
 **PlateGate** is an advanced system for recognizing Iranian vehicle license plates and managing entry/exit events. Built with modern technologies like **YOLO** for plate detection, **CNN** for character recognition, and **FastAPI** for the backend API, it provides a robust solution for automated vehicle tracking and billing based on parking duration. The project includes a user-friendly web interface for uploading images, viewing detection results, and generating payroll reports.
 
 
-![examlpe](images/photo_2025-09-21_03-59-37.jpg)
-![examlpe](images/photo_2025-09-21_04-00-09.jpg)
-![examlpe](images/photo_2025-09-21_04-00-16.jpg)
-![examlpe](images/unnamed.png)
-![examlpe](images/unnamed%20(1).png)
+
 
 
 ---
@@ -156,7 +152,11 @@ Due to the sensitive nature of the project, a live demo is not provided in this 
 2. Contact the repository owner for access to a private demo (if available).
 
 *Sample output (mock-up):*  
-![Sample Detection](https://via.placeholder.com/300x150.png?text=Sample+Plate+Detection)
+![examlpe](images/photo_2025-09-21_03-59-37.jpg)
+![examlpe](images/photo_2025-09-21_04-00-09.jpg)
+![examlpe](images/photo_2025-09-21_04-00-16.jpg)
+![examlpe](images/unnamed.png)
+![examlpe](images/unnamed%20(1).png)
 
 ---
 
